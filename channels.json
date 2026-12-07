@@ -1,0 +1,74 @@
+{
+"channels": [
+{
+"lcn": 1,
+"name": "TVP 1",
+"url": "https://vod.tvp.pl/live,1/tvp-1,399697",
+"frame": "4:3",
+"now": "Wiadomości dnia",
+"next": "Pogoda i sport",
+"group": "OGÓLNE",
+"format": "4:3"
+},
+{
+"lcn": 2,
+"name": "TVP 2",
+"url": "https://vod.tvp.pl/live,1/tvp-2,399698",
+"frame": "4:3",
+"now": "Panorama",
+"next": "Kabaretowy wieczór 2012",
+"group": "OGÓLNE",
+"format": "4:3"
+},
+{
+"lcn": 3,
+"name": "TVP INFO",
+"url": "https://vod.tvp.pl/live,1/tvp-info,399699",
+"frame": "4:3",
+"now": "Serwis informacyjny na żywo",
+"next": "Kurier regionalny",
+"group": "INFORMACJE",
+"format": "4:3"
+},
+{
+"lcn": 25,
+"name": "Republika",
+"url": "https://www.youtube.com/embed/dzntyCTgJMQ?autoplay=1&enablejsapi=1",
+"frame": "4:3",
+"now": "Wydarzenia",
+"next": "Film fabularny",
+"group": "WIADOMOŚCI",
+"format": "4:3"
+},
+{
+"lcn": 47,
+"name": "LF ONE",
+"url": "https://www.youtube.com/embed/live_stream?channel=UCNnQZayY_C0pYE95PBavM4Q&autoplay=1",
+"frame": "4:3",
+"now": "Brak Informacji o EPG",
+"next": "Brak Informacji o EPG",
+"group": "OGÓLNO-ROZRYWKOWE",
+"format": "4:9"
+},
+{
+"lcn": 150,
+"name": "TVP VOD",
+"url": "https://vod.tvp.pl/",
+"frame": "4:3",
+"now": "Galileo",
+"next": "Serial dokumentalny",
+"group": "HbbTV",
+"format": "4:3"
+},
+{
+"lcn": ,
+"name": "TVZ",
+"url": "https://www.youtube.com/embed/z6SWNeoBHuU&autoplay=1",
+"frame": "4:3",
+"now": "Kino nocne",
+"next": "Komedia z lat 90.",
+"group": "LOKALNE",
+"format": "4:3"
+},
+]
+}
